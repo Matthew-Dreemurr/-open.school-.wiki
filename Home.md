@@ -11,10 +11,10 @@
 * [Salons textuels & vocaux](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#salons-textuels--vocaux)
 
 ### [Profs](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs)
-* [step1]()
-* [step2]()
-* [step3]()
-* [step4]()
+* [Invitation & compte discord](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs#invitation--compte-discord)
+* [Règlement & Rôle](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs#r%C3%A8glement--r%C3%B4le)
+* [Salons textuels & vocaux](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs#salons-textuels--vocaux)
+
 
 
 
