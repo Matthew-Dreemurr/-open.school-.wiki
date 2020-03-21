@@ -24,6 +24,9 @@ Sélectionné votre :
 2. Option
 3. Classe
 
+![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/reglement+classe.gif?raw=true)
+
+
 ## step 3
 
 
