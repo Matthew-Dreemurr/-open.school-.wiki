@@ -37,12 +37,12 @@ Sélectionné votre :
 * demander de l’aide 
 
 Tous les salons sont rangés par “catégorie” : 
-* 📣 Règles & ... 📣
-* Général
-* Remise [option]
-* Consignes [option+année]
-* Foire aux Questions [degrés]
-* [Votre classe]
+* [📣 Règles & ... 📣]()
+* [Général]()
+* [Remise [option]]()
+* [Consignes [option+année]]()
+* [Foire aux Questions [degrés]]()
+* [[Votre classe]]()
 
 
 
