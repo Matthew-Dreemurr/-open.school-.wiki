@@ -38,7 +38,7 @@ Sélectionnez votre :
 
 Tous les salons sont rangés par “catégorie” : 
 * [📣 Règles & ... 📣](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves/#-r%C3%A8gles---)
-* [Général](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves/#general)
+* [Général](#general)
 * [Remise [option]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves/#remise-option)
 * [Consignes [option+année]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#consignes-optionann%C3%A9e)
 * [Foire aux Questions [degrés]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#foire-aux-questions-degr%C3%A9s)
