@@ -1,4 +1,4 @@
-# Wiki Open.School
+# Open.School
 
 
 ## [Home](https://github.com/Matthew-Dreemurr/-open.school-/wiki/)
