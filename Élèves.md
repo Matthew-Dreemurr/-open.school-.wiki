@@ -54,5 +54,14 @@ Ici vous trouverez des salons textuel et vocal pour discuter de tout et de rein
 Certains prof de TI souhaite que les élèves fassent leurs remise dans leurs salons respectif.
 Veillez bien à mettre votre nom et classe lors d’une remise d’un exercice.
 
+### Consignes [option+année]
+Toutes les consignes des cours d’option et généraux y sont poster.
+
+### Foire aux Questions [degrés]
+Dans ce salon vous pouvez poser des question sur tous les cours selon votre degré.
+Et pour ceux qui veulent aider des salons vocaux sont disponible 
+
+### [Votre classe]
+Ici ce trouve le groupe privé de votre classe.
 
 ## step 4
