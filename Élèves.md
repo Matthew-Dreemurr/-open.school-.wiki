@@ -1,4 +1,4 @@
-> Ici je vous donnerais toutes les info pour utiliser au mieux discord ! 
+# Ici je vous donnerais toutes les info pour utiliser au mieux discord ! 
 
 ## Invitation & Compte discord
 Vous avez surement rejoins le discord via ce lien [discord.gg/m4f8E7q](https://discord.gg/m4f8E7q)
