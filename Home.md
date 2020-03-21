@@ -1,4 +1,30 @@
-Welcome to the -open.school- wiki!
+# Welcome to the -open.school- wiki!
+
+## Ici vous trouverez tout ce qui à a savoir sur discord <open.school/>
+
+
+
+### [Home](https://github.com/Matthew-Dreemurr/-open.school-/wiki/)
+
+### [Élèves](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Élèves)
+* [Invitation & compte discord](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#invitation--compte-discord)
+* [Règlement & Rôle](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#r%C3%A8glement--r%C3%B4le)
+* [step3]()
+* [step4]()
+
+### [Profs](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs)
+* [step1]()
+* [step2]()
+* [step3]()
+* [step4]()
+
+
+
+
+
+
+
+
 
 > Bonjour a toutes et à tous! 
 > Je viens vous parler du serveur discord que nous avons mis en place avec d'autres élèves de TI, nous l'avons mise à jour de la sorte qu'il fonctionne encore mieux qu'avant!
