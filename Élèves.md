@@ -29,7 +29,7 @@ Sélectionné votre :
 ![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/reglement+classe.gif?raw=true)
 
 
-## Salons textuels et vocaux
+## Salons textuels & vocaux
 ### Plusieurs salons textuels sont disponibles pour :
 * discuter de tout et de rien 
 * recevoir les consignes des profs 
