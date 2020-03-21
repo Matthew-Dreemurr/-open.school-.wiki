@@ -1,12 +1,12 @@
 # Wiki
 
-## [Profs]()
+## [Profs](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Profs)
 * [step1]()
 * [step2]()
 * [step3]()
 * [step4]()
 
-## [Élèves]()
+## [Élèves](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Élèves)
 * [step1]()
 * [step2]()
 * [step3]()
