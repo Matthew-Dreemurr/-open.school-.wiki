@@ -1,14 +1,14 @@
 # Ici je vous donnerais toutes les infos pour utiliser au mieux discord ! 
 
 ## Invitation & Compte discord
-Vous avez sûrement rejoins le discord via ce lien [discord.gg/m4f8E7q](https://discord.gg/m4f8E7q)
+Vous avez sûrement rejoint le discord via ce lien [discord.gg/m4f8E7q](https://discord.gg/m4f8E7q)
 
 Une fois que vous avez cliqué sur ce lien d’invitation la page discord s'ouvrira si vous êtes sur PC ou vous demandera d'installer [l'appli](https://discordapp.com/download) si vous êtes sur GSM.
 
 ### Pour vous enregistrer il vous faudra :
-1. créer un pseudo 
-2. mettre votre adresse mail
-3. créer un mot de passe
+1. Créer un pseudo 
+2. Mettre votre adresse mail
+3. Créer un mot de passe
 
 ![invitaion.gif](https://raw.githubusercontent.com/Matthew-Dreemurr/-open.school-/master/invitaion.gif) 
 
@@ -36,16 +36,16 @@ Sélectionnez votre :
 * les remises des travaux
 * demander de l’aide 
 
-Tous les salons sont rangés par “catégorie” : 
+Tous les salons sont rangés par “catégories” : 
 * [📣 Règles & ... 📣](#-règles---)
 * [Général](#general)
 * [Remise [option]](#remise-option)
-* [Consignes [option+année]](#consignes-optionannée)
+* [Consignes [option+année]](#consignes-option-année)
 * [Foire aux Questions [degrés]](#foire-aux-questions-degrés)
 * [[Votre classe]](#votre-classe)
 
 ### 📣 Règles & ... 📣
-Ici se trouvent toutes les info concernant le discord <OS/>
+Ici se trouvent toutes les infos concernant le discord 
 
 ![regle&...](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/regle&....png?raw=true)
 
@@ -54,9 +54,8 @@ Ici vous trouverez des salons textuels et vocaux pour discuter de tout et de rie
 
 ![general.png](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/general.png?raw=true)
 
-### Remise [option]
-Certains profs de TI souhaitent que les élèves fassent leurs remises dans leurs salons respectifs.
-Veillez bien à mettre votre nom et classe lors d’une remise d’un exercice.
+### Remise [option] 
+Certains profs de TI souhaitent que les élèves fassent leurs remises dans leurs salons respectifs. Veillez bien à mettre votre nom et classe lors d’une remise d’un exercice. 
 
 ![remise.png](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/remise.png?raw=true)
 
@@ -65,14 +64,12 @@ Toutes les consignes des cours d’options et généraux y sont poster.
 
 ![consigne](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/consigne.png?raw=true)
 
-### Foire aux Questions [degrés]
-Dans ce salon vous pouvez poser des questions sur tous les cours selon votre degré.
-Et pour ceux qui veulent aider des salons vocaux sont disponibles. 
+### Foire aux Questions [degrés] 
+Dans ce salon vous pouvez poser des questions sur tous les cours selon votre degré.Et pour ceux qui veulent aider des salons vocaux sont disponibles. 
 
 ![FAQ](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/FAQ.png?raw=true)
 
 ### [Votre classe]
-Ici se trouve le groupe privé de votre classe.
+Ici se trouve le groupe privé de votre classe. 
 
 ![classe](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/calsse.png?raw=true)
-
