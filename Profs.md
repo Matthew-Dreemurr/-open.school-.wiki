@@ -64,7 +64,7 @@ Ici vous trouverez des salons textuels et vocaux pour discuter de tout et de rie
 
 ### Remise [option] 
 Certains profs de TI souhaitent que les élèves fassent leurs remises dans leurs salons respectifs.
-Pour éviter d’être perdu mettez un :ok: sur les remises des élèves.
+Pour éviter d’être perdu mettez un :ok: sur les remises des élèves quand vous avez récupéré l'exercice. 
 
 ![remise.png](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/remise.png?raw=true)
 
@@ -86,4 +86,3 @@ Et pour ceux qui veulent aider des salons vocaux sont disponibles.
 Ici se trouve le groupe privé de vos classe. 
 
 ![classe](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/calsse.png?raw=true)
-
