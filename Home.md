@@ -10,6 +10,8 @@
 
 https://discord.gg/m4f8E7q
 
+<iframe src="https://discordapp.com/widget?id=680112147333644303&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
+
 ### Ici je vous donnerais toutes les info pour utiliser au mieux discord !
 
 ## step 1
