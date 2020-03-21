@@ -32,7 +32,7 @@ Pour avoir le rôle de professeur contacter un administrateur.
 
 
 
-### Dans mon exemple je suis un prof qui donne cours en 6ème, en option TI et j’ai les classe 6 TI K L M
+> Dans mon exemple je suis un prof qui donne cours en 6ème, en option TI et j’ai les classe 6 TI K L M
 
 ![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/role%20prof.gif?raw=true)
 
