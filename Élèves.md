@@ -29,7 +29,7 @@ Sélectionné votre :
 ![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/reglement+classe.gif?raw=true)
 
 
-## step 3
+## Salons textuel et vocaux
 
 
 ## step 4
