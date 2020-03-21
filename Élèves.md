@@ -24,7 +24,7 @@ Sélectionnez votre :
 2. Option
 3. Classe
 
-### Dans mon exemple je suis en 6ème, en TI et en 6TIK
+> Dans mon exemple je suis en 6ème, en TI et en 6TIK
 
 ![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/reglement+classe.gif?raw=true)
 
