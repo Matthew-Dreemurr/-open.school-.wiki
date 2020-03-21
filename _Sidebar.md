@@ -1,8 +1,13 @@
-**lorem**
-* [HOME](https://github.com/Matthew-Dreemurr/-open.school-/wiki)
+# Wiki
 
-**Lorem**
-* [step1](https://github.com/Matthew-Dreemurr/-open.school-/wiki#step-1)
-* [step2](https://github.com/Matthew-Dreemurr/-open.school-/wiki#step-2)
-* [step3](https://github.com/Matthew-Dreemurr/-open.school-/wiki#step-3)
-* [step4](https://github.com/Matthew-Dreemurr/-open.school-/wiki#step-4)
+## [Profs]()
+* [step1]()
+* [step2]()
+* [step3]()
+* [step4]()
+
+## [Élèves]()
+* [step1]()
+* [step2]()
+* [step3]()
+* [step4]()
