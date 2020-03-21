@@ -25,7 +25,7 @@ Sélectionnez toutes les:
 2. Option
 3. Classe
 
-ou vous donnez cours.
+où vous donnez cours.
 
 
 Pour avoir le rôle de professeur contacter un administrateur.
