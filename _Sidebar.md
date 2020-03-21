@@ -1,6 +1,6 @@
-# Wiki `<OS/>`
+# Wiki Open.School
 ***
- 
+## [Home](https://github.com/Matthew-Dreemurr/-open.school-/wiki/)
 
 ## [Élèves](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Élèves)
 * [Invitation & compte discord](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#invitation--compte-discord)
