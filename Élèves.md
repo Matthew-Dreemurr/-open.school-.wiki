@@ -44,6 +44,15 @@ Tous les salons sont rangés par “catégorie” :
 * [Foire aux Questions [degrés]]()
 * [[Votre classe]]()
 
+### 📣 Règles & ... 📣
+Ici ce trouve toutes les info concernant le discord <OS/>
+
+### General
+Ici vous trouverez des salons textuel et vocal pour discuter de tout et de rein
+
+### Remise [option]
+Certains prof de TI souhaite que les élèves fassent leurs remise dans leurs salons respectif.
+Veillez bien à mettre votre nom et classe lors d’une remise d’un exercice.
 
 
 ## step 4
