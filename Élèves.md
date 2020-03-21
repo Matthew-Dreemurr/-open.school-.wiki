@@ -1,6 +1,6 @@
 > Ici je vous donnerais toutes les info pour utiliser au mieux discord ! 
 
-## Invitation & compte discord
+## Invitation & Compte discord
 Vous avez surement rejoins le discord via ce lien [discord.gg/m4f8E7q](https://discord.gg/m4f8E7q)
 
 Une fois que vous avez cliquer sur ce lien d’invitation la page discord s'ouvrira si vous êtes sur PC ou vous demandera d'installer [l'appli](https://discordapp.com/download) si vous êtes sur GSM.
@@ -12,8 +12,17 @@ Une fois que vous avez cliquer sur ce lien d’invitation la page discord s'ouvr
 
 ![invitaion.gif](https://raw.githubusercontent.com/Matthew-Dreemurr/-open.school-/master/invitaion.gif) 
 
-## step 2
+## Règlement & Rôle 
+### Pour avoir accès au discord il vous faut accepter le règlement.
+Pour cela lisez attentivement le règlement, en cochant sur le ✅ pour dire que vous avez lue et approuvé.
 
+### Accéder au salon de votre année classe et option 
+Il y a plusieurs salons disponible, mais pour y accéder il vous faut nous donner les bonne information.
+
+Sélectionné votre :
+1. Année
+2. Option
+3. Classe
 
 ## step 3
 
