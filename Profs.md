@@ -10,7 +10,7 @@ Une fois que vous avez cliqué sur ce lien d’invitation la page discord s'ouvr
 2. Mettre votre adresse mail
 3. Créer un mot de passe
 
-![invitaion.gif]https://github.com/Matthew-Dreemurr/-open.school-/blob/master/connection%20prof.gif?raw=true) 
+![invitaion.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/connection%20prof.gif?raw=true) 
 
 ## Règlement & Rôle 
 ### Pour avoir accès au discord il vous faut accepter le règlement.
