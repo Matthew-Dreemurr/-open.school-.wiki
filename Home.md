@@ -2,6 +2,7 @@
 
 ## Ici vous trouverez tout ce qui à a savoir sur discord <open.school/>
 
+### ⚠️**Site en cour de construction**⚠️
 
 
 ### [Home](https://github.com/Matthew-Dreemurr/-open.school-/wiki/)
