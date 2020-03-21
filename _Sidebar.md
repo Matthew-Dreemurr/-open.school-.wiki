@@ -1,5 +1,5 @@
 **lorem**
-* [home](https://github.com/Matthew-Dreemurr/-open.school-/wiki#welcome-to-the--openschool--wiki)
+* [HOME](https://github.com/Matthew-Dreemurr/-open.school-/wiki)
 
 **Lorem**
 * [step1](https://github.com/Matthew-Dreemurr/-open.school-/wiki#step-1)
