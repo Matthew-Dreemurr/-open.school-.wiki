@@ -10,7 +10,7 @@ Une fois que vous avez cliqué sur ce lien d’invitation la page discord s'ouvr
 2. Mettre votre adresse mail
 3. Créer un mot de passe
 
-![invitaion.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/connection%20prof.gif?raw=true) 
+![invitaion.gif]https://github.com/Matthew-Dreemurr/-open.school-/blob/master/connection%20prof.gif?raw=true) 
 
 ## Règlement & Rôle 
 ### Pour avoir accès au discord il vous faut accepter le règlement.
@@ -25,7 +25,7 @@ Sélectionnez toutes les:
 2. Option
 3. Classe
 
-où vous donnez cours.
+ou vous donnez cours.
 
 
 Pour avoir le rôle de professeur contacter un administrateur.
@@ -34,7 +34,7 @@ Pour avoir le rôle de professeur contacter un administrateur.
 
 ### Dans mon exemple je suis un prof qui donne cours en 6ème, en option TI et j’ai les classe 6 TI K L M
 
-![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/reglement+classe.gif?raw=true)
+![reglement+classe.gif](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/role%20prof.gif?raw=true)
 
 
 ## Salons textuels & vocaux
