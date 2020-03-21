@@ -13,7 +13,9 @@ https://discord.gg/m4f8E7q
 ### Ici je vous donnerais toutes les info pour utiliser au mieux discord !
 
 ## step 1
+accepter l’invitation et cree unn compte discord 
 
+![invitaion.gif](https://raw.githubusercontent.com/Matthew-Dreemurr/-open.school-/master/invitaion.gif) 
 
 ## step 2
 
