@@ -37,12 +37,12 @@ Sélectionnez votre :
 * demander de l’aide 
 
 Tous les salons sont rangés par “catégorie” : 
-* [📣 Règles & ... 📣](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves/#-r%C3%A8gles---)
+* [📣 Règles & ... 📣](#-règles---)
 * [Général](#general)
-* [Remise [option]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves/#remise-option)
-* [Consignes [option+année]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#consignes-optionann%C3%A9e)
-* [Foire aux Questions [degrés]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#foire-aux-questions-degr%C3%A9s)
-* [[Votre classe]](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#votre-classe)
+* [Remise [option]](#remise-option)
+* [Consignes [option+année]](#consignes-optionannée)
+* [Foire aux Questions [degrés]](#foire-aux-questions-degrés)
+* [[Votre classe]](#votre-classe)
 
 ### 📣 Règles & ... 📣
 Ici se trouvent toutes les info concernant le discord <OS/>
@@ -75,3 +75,4 @@ Et pour ceux qui veulent aider des salons vocaux sont disponibles.
 Ici se trouve le groupe privé de votre classe.
 
 ![classe](https://github.com/Matthew-Dreemurr/-open.school-/blob/master/calsse.png?raw=true)
+
