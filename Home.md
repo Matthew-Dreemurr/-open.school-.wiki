@@ -10,6 +10,8 @@
 
 https://discord.gg/m4f8E7q
 
-## Ici je vous donnerais toutes les info pour utiliser au mieux discord !
+### ## Ici je vous donnerais toutes les info pour utiliser au mieux discord !
+
+## step 1
 
 
