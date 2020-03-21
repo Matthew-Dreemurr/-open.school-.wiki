@@ -38,11 +38,16 @@ https://discord.gg/m4f8E7q
 
 
 > Remerciements spécial à :
+>
 > Toneitat
+>
 > Catossica
+>
 > Leptys
+>
 > Timbow 
+>
 > Flop
-
-
+>
+>
 > Projet dirigé par Matthew_Dreemurr
