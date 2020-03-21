@@ -4,7 +4,7 @@
 
 ### ⚠️**Site en cour de construction**⚠️
 
-
+Ici toutes la documentation pour utiliser correctement les discord <OS/> pour les profs ou les élèves !
 ### [Élèves](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Élèves)
 * [Invitation & compte discord](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#invitation--compte-discord)
 * [Règlement & Rôle](https://github.com/Matthew-Dreemurr/-open.school-/wiki/%C3%89l%C3%A8ves#r%C3%A8glement--r%C3%B4le)
@@ -34,3 +34,15 @@
 
 https://discord.gg/m4f8E7q
 
+
+
+
+> Remerciements spécial à :
+> Toneitat
+> Catossica
+> Leptys
+> Timbow 
+> Flop
+
+
+> Projet dirigé par Matthew_Dreemurr
