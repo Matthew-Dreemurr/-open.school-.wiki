@@ -64,4 +64,3 @@ Et pour ceux qui veulent aider des salons vocaux sont disponible
 ### [Votre classe]
 Ici ce trouve le groupe privé de votre classe.
 
-## step 4
