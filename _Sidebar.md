@@ -1,5 +1,6 @@
 # Wiki Open.School
-***
+
+
 ## [Home](https://github.com/Matthew-Dreemurr/-open.school-/wiki/)
 
 ### [Élèves](https://github.com/Matthew-Dreemurr/-open.school-/wiki/Élèves)
