@@ -46,4 +46,4 @@ https://discord.gg/m4f8E7q
 > * Flop
 
 
-`Projet dirigé par Matthew_Dreemurr`
+`Projet dirigé par Matthew_Dreemurr avec <3`
